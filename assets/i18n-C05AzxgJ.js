@@ -1,0 +1,1 @@
+export{t as L}from"./i18n-B4p0DaQ-.js";

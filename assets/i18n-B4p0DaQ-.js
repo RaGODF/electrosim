@@ -1,0 +1,1 @@
+var e=globalThis.localStorage?.getItem(`es-lang`)||`ru`,t=()=>e,n=t=>{e=t,localStorage.setItem(`es-lang`,t)},r=(t,n)=>e===`ru`?t:n;export{t as n,n as r,r as t};
